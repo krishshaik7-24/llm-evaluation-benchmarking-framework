@@ -1,0 +1,4 @@
+model,mrr,ndcg
+Claude,1.0,1.0
+GPT,1.0,0.9839
+Gemini,0.5,0.6309

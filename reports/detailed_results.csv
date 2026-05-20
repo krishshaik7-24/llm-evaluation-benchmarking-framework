@@ -1,0 +1,16 @@
+query,model,mrr,ndcg
+What is RAG?,GPT,1.0,0.9197
+What is RAG?,Claude,1.0,1.0
+What is RAG?,Gemini,0.5,0.6309
+What is vector search?,GPT,1.0,1.0
+What is vector search?,Claude,1.0,1.0
+What is vector search?,Gemini,0.5,0.6309
+What is model benchmarking?,GPT,1.0,1.0
+What is model benchmarking?,Claude,1.0,1.0
+What is model benchmarking?,Gemini,0.5,0.6309
+What is NDCG used for?,GPT,1.0,1.0
+What is NDCG used for?,Claude,1.0,1.0
+What is NDCG used for?,Gemini,0.5,0.6309
+What is MRR used for?,GPT,1.0,1.0
+What is MRR used for?,Claude,1.0,1.0
+What is MRR used for?,Gemini,0.5,0.6309
